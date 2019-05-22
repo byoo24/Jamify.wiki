@@ -3,7 +3,7 @@
 Live link
 
 * [[MVP list|MVP List]]
-* [[Schema|schema]]
+* [[Schema|Schema]]
 * Sample State
 * Frontend routes and components
 * Backend routes
