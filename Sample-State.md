@@ -14,7 +14,7 @@
         playlist_ids: [63, 92, 30],
         following_ids: [23, 2],
       }
-    },
+    },  // users
     playlists: {
       52: {          // Official Spotify Playlists has a different header layout
         id: 52,
@@ -32,7 +32,7 @@
         thumbnail_url: "image/file/url",   // based on most listened to songs within playlist
         spotify_created: false,
       }
-    },
+    },  // playlists
     songs: {
         101: {
             id: 101,
@@ -50,7 +50,7 @@
             album: '24k Magic',
             song_url: 'aws.com/bruno_mars_24k.mp3'
         }
-    },
+    },  // songs
     queue: [101, 201, 301, 401],        // An array of song_ids for continuous play. It's an array so we can Shuffle and Sort easily.
     history: [130, 230, 330, 430],      // An array of song_ids. along with Queue, Spotify has a History of songs.  Not sure how Spotify is using this. (Need to revisit this)
   }, // entities
