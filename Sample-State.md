@@ -32,19 +32,27 @@
         thumbnail_url: "image/file/url",   // based on most listened to songs within playlist
         spotify_created: false,
       }
-
     },
-    queue: [    // Separate playlist for continuous play. And it's an Array to shuffle and sort
-        {
-          song_id: 101,
-          song_url: 'aws.com/ariana_grande_bad_idea.mp3'
+    songs: {
+        101: {
+            id: 101,
+            title: 'Bad Idea',
+            artist: 'Ariana Grande',
+            length: '3:32',
+            album: 'Bad Idea',
+            song_url: 'aws.com/ariana_grande_bad_idea.mp3'
         },
-        {
-          song_id: 201,
-          song_url: 'aws.com/bruno_mars_24k.mp3'
+        201: {
+            id: 201,
+            title: '24K',
+            artist: 'Bruno Mars',
+            length: '3:23',
+            album: '24k Magic',
+            song_url: 'aws.com/bruno_mars_24k.mp3'
         }
-    ]
-
+    },
+    queue: [101, 201, 301, 401],        // An array of song_ids for continuous play. It's an array so we can Shuffle and Sort easily.
+    history: [130, 230, 330, 430],      // An array of song_ids. along with Queue, Spotify has a History of songs.  Not sure how Spotify is using this. (Need to revisit this)
   }, // entities
   ui: {
     loading: true
