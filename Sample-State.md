@@ -16,7 +16,7 @@
       }
     },
     playlists: {
-      52: {          // Official Spotify Playlists has a different layout
+      52: {          // Official Spotify Playlists has a different header layout
         id: 52,
         name: "Today's Top Hits"
         song_ids: [209, 102, 800, 320],
@@ -29,12 +29,12 @@
         name: "My Awesome Playlist",
         song_ids: [99, 222, 302, 400],
         background_url: null,
-        thumbnail_url: "image/file/url",   // based on most listened to within playlist
+        thumbnail_url: "image/file/url",   // based on most listened to songs within playlist
         spotify_created: false,
       }
 
     },
-    queue: [    // Separate playlist for continuous play. It's an Array to shuffle and sort
+    queue: [    // Separate playlist for continuous play. And it's an Array to shuffle and sort
         {
           song_id: 101,
           song_url: 'aws.com/ariana_grande_bad_idea.mp3'
@@ -47,7 +47,7 @@
 
   }, // entities
   ui: {
-
+    loading: true
   },
   errors: {
     login: ["Incorrect username/password"]
