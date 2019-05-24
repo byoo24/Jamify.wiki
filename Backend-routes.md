@@ -25,3 +25,13 @@
 **`songs`**
 + GET /api/songs/:id - returns a single song
 
+
+**`artists`**
++ GET /api/artists - return array of artists
+
+**`albums`**
++ GET /api/artists/albums/:id - return array of albums made by an artist
+
+
+**`genres`**
++ GET /api/genres/ - return index of genres
