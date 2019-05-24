@@ -100,6 +100,8 @@ Visual Representation: [dbdiagram.io](https://dbdiagram.io/d/5ce4af2f1f6a891a6a6
 | `images` | array | - |
 | `bio` | text | - |
 | `social_media` | array | - |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `name`
 * foreign key `genre_id` => `GENRES.id`
@@ -116,6 +118,8 @@ Visual Representation: [dbdiagram.io](https://dbdiagram.io/d/5ce4af2f1f6a891a6a6
 | `title` | string | not null |
 | `cover` | image | not null |
 | `copyright` | text | - |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * index on `title`
 
@@ -130,6 +134,7 @@ Visual Representation: [dbdiagram.io](https://dbdiagram.io/d/5ce4af2f1f6a891a6a6
 | --- | --- | --- |
 | `id` | integer | not null, primary key |
 | `category` | string | not null, unique |
+
 
 index on `category`
 
