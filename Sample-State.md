@@ -94,10 +94,13 @@
         category: 'pop'
       }
     }, // genres
-    current_song: 201,                   // pointer inside the queue
-    queue: [101, 201, 301, 401],        // An array of song_ids for continuous play. It's an array so we can Shuffle and Sort easily.
-    history: [130, 230, 330, 430],      // An array of song_ids. along with Queue, Spotify has a History of songs.  Not sure how Spotify is using this. (Need to revisit this)
+    
   }, // entities
+
+  current_song: 201,                   // pointer inside the queue
+  queue: [101, 201, 301, 401],        // An array of song_ids for continuous play. It's an array so we can Shuffle and Sort easily.
+  history: [130, 230, 330, 430],      // An array of song_ids. along with Queue, Spotify has a History of songs.  Not sure how Spotify is using this. (Need to revisit this)
+
   ui: {
     loading: true
   },
