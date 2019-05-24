@@ -42,7 +42,7 @@ Visual Representation: [dbdiagram.io](https://dbdiagram.io/d/5ce4af2f1f6a891a6a6
 * foreign key `author_id` => `USERS.id`
 
 
-## ** follower_playlists (joins table) **
+## **`follower_playlists (joins table)`**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ Visual Representation: [dbdiagram.io](https://dbdiagram.io/d/5ce4af2f1f6a891a6a6
 * foreign key `genre_id` => `GENRE.id`
 
 
-## ** playlist_songs (joins table) **
+## **`playlist_songs (joins table)`**
 
 | Column Name | Data Type | Details |
 | --- | --- | --- |
