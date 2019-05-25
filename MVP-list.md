@@ -1,11 +1,9 @@
 # MVP list
 
 ### 0. Prep
-+ Bootstrap grid-system
 + Font-awesome (for Spotify logo and button icons)
 + Font Family: Circular (need something similar)
 + Need color palette
-+ Window size breakpoints for Mobile-First-Design (bonus)
 
 
 ### 1. Hosting on Heroku
