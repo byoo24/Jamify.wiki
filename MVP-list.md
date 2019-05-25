@@ -11,29 +11,29 @@
 ### 1. Hosting on Heroku
 + Properly setup Heroku and AWS
 
-### 2. Production README
-+ Create a Production README before final day
 
-
-### 3. Home Page and Auth (1 day)
+### 2. Home Page and Auth (1 day)
 + Create Landing Page, SignIn and Login page
 + Redirect to player (React) on successful login
 
-### 4. Song/Playlist CRUD (X day)
+### 3. Song/Playlist CRUD (X day)
 + UI: Main layer, User/playlist Layer, Audio Layer, Friends Layer
 + Allow user to create a playlist and add music
 
 
-### 5. Browsing of Albums/Artists (2 days)
+### 4. Browsing of Albums/Artists (2 days)
 + Allow user to view a list of songs
 
 
-### 6. Continuous play while navigating site (2 day)
+### 5. Continuous play while navigating site (2 day)
 + Properly implement the Queue and History
 
 
-### 7. Search (2 day)
+### 6. Search (2 day)
 + Search tab that brings up a list of Songs/Albums/Artists/Users
+
+### 7. Production README
++ Create a Production README before final day
 
 
 ### 8. Bonus: Following playlists/Friending users
