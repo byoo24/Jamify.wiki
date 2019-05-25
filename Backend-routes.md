@@ -20,7 +20,9 @@
 + GET /api/playlists/:id - returns a single playlist
 + POST /api/playlists - creates a new playlist
 + PATCH /api/playlists - edit a playlist
-+ DELETE /api/playlists - destroys a playlist
++ DELETE /api/playlists/:id - destroys a playlist
++ POST /api/playlists/:id/songs/:id - add a song to playlist
++ DELETE /api/playlists/:id/songs/:id - remove a song from playlist
 
 **`songs`**
 + GET /api/songs/:id - returns a single song
@@ -28,9 +30,11 @@
 
 **`artists`**
 + GET /api/artists - return array of artists
++ GET /api/artists/:id - return a single artist
+
 
 **`albums`**
-+ GET /api/artists/albums/:id - return array of albums made by an artist
++ GET /api/artists/:id/album/ - return array of albums made by an artist
 
 
 **`genres`**
