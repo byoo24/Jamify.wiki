@@ -3,7 +3,6 @@
 Out components are organized as follows:
 + Root
   - App
-      * `Logo` (a separate logo component to be easily accessible to other components)
       * `Landing Page` (separate from music player)
         + NavBar
         + Home Page or Account View
@@ -21,15 +20,24 @@ Out components are organized as follows:
           - Player controls
         + (main player components)
 
+Login/Signup routes:
++ /login
+  - login form
++ /signup
+  - signup form
 
 
 The following routes, defined in WebPlayer's main components, will render:
 + /browse/:category
   - PlaylistIndex
     * PlaylistItem
-+ /artist/:name
++ /playlists/new
+  - new playlist form
++ /playlists/:id
+  - PlaylistItem
++ /artist/:id
   - AlbumIndex
-  - SongIndex?
-+ /album/:title
++ /album/:id
   - AlbumItem
-  - AlbumItem/SongItem?
++ /users/:id
+  - PlaylistIndex
