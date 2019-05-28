@@ -21,37 +21,37 @@ Our components are organized as follows:
           - Player controls
         + (main player components)
 
-Our frontend routes are organized as follows: (bold takes priority)
+## Our frontend routes are organized as follows: (highlighted takes priority)
 
 ### / (landing page)
-+ **/**
++ `/`
 
 ### signup
-+ **/signup**
++ `/signup`
 
 ### login
-+ **/login**
++ `/login`
 
 ### /browse/:category
-+ **/browse/featured** (home page of music player)
++ `/browse/featured` (home page of music player)
 + /browse/podcasts
 + /browse/charts
-+ **/browse/genres**
-+ **/browse/newreleases**
++ `/browse/genres`
++ `/browse/newreleases`
 + /browse/discover
 
 #### /search
 + /search/recent
 + /search/results/bruno%20mars
-+ **/search/artists/bruno%20mars**
-+ **/search/songs/bruno%20mars**
-+ **/search/albums/bruno%20mars**
++ `/search/artists/bruno%20mars`
++ `/search/songs/bruno%20mars`
++ `/search/albums/bruno%20mars`
 + /search/playlists/bruno%20mars
 + /search/episodes/bruno%20mars
 + /search/podcasts/bruno%20mars
 
 #### /collection
-+ **/collection/playlists**
++ `/collection/playlists`
 + /made-for-you
 + /collection/tracks
 + /collection/albums
@@ -59,16 +59,16 @@ Our frontend routes are organized as follows: (bold takes priority)
 + /collection/podcasts
 
 #### /album
-+ **/album/:id**
++ `/album/:id`
 
 #### /artist
-+ **/artist/:id**
++ `/artist/:id`
 
 #### /plalist
-+ **playlist/:id**
++ `playlist/:id`
 (note: using the webplayer, I don't see a frontend route to create a playlist, it's most likely an ajax request)
 
 #### /user
-+ **/settings/account**
++ `/settings/account`
 + /account/overview/
 (note: I don't know how to search for users. The only option I see is the friends tab through the app and that goes through facebook.)
