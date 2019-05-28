@@ -1,15 +1,16 @@
 # Frontend Routes
 
-Out components are organized as follows:
+Our components are organized as follows:
 + Root
   - App
       * `Landing Page` (separate from music player)
         + NavBar
-        + Home Page or Account View
-        + Footer (small description and my info)
+        + Home Page and Account View
+        + Footer
       * `Login/Signup` (Layout is different)
-        + Normal Login/Signup page (with demo login)
-      * `WebPlayer`
+        + Login page
+        + Signup page
+      * `MusicPlayer`
         + NavBar (left side)
           - Logo
           - Links (Home, Search, Your Library)
@@ -20,24 +21,43 @@ Out components are organized as follows:
           - Player controls
         + (main player components)
 
-Login/Signup routes:
-+ /login
-  - login form
-+ /signup
-  - signup form
+Our frontend routes are organized as follows: (bold takes priority)
 
+### / (home page of music player)
++ **/browse/featured**
 
-The following routes, defined in WebPlayer's main components, will render:
-+ /browse/:category
-  - PlaylistIndex
-    * PlaylistItem
-+ /playlists/new
-  - new playlist form
-+ /playlists/:id
-  - PlaylistItem
-+ /artist/:id
-  - AlbumIndex
-+ /album/:id
-  - AlbumItem
-+ /users/:id
-  - PlaylistIndex
+### /browse/:category
++ **/browse/featured**
++ /browse/podcasts
++ /browse/charts
++ **/browse/genres**
++ **/browse/newreleases**
++ /browse/discover
+
+#### /search
++ /search/recent
++ /search/results/bruno%20mars
++ **/search/artists/bruno%20mars**
++ **/search/songs/bruno%20mars**
++ **/search/albums/bruno%20mars**
++ /search/playlists/bruno%20mars
++ /search/episodes/bruno%20mars
++ /search/podcasts/bruno%20mars
+
+#### /collection
++ **/collection/playlists**
++ /made-for-you
++ /collection/tracks
++ /collection/albums
++ /collection/artists
++ /collection/podcasts
+
+#### /album
++ **/album/:id**
+
+#### /plalist
++ **playlist/:id**
+
+#### /user
++ **/settings/account**
++ **/account/overview/**
