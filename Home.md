@@ -1,6 +1,6 @@
 # Spotify Design Documents
 
-Live link
+[[Live link|https://jamifyy.herokuapp.com/#/]]
 
 * [[MVP list|MVP List]]
 * [[Schema|Schema]]
