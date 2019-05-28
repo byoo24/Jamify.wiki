@@ -32,9 +32,6 @@ Our frontend routes are organized as follows: (bold takes priority)
 ### login
 + **/login**
 
-### / (home page of music player)
-+ **/browse/featured**
-
 ### /browse/:category
 + **/browse/featured** (home page of music player)
 + /browse/podcasts
