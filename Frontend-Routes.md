@@ -23,11 +23,20 @@ Our components are organized as follows:
 
 Our frontend routes are organized as follows: (bold takes priority)
 
+### / (landing page)
++ **/**
+
+### signup
++ **/signup**
+
+### login
++ **/login**
+
 ### / (home page of music player)
 + **/browse/featured**
 
 ### /browse/:category
-+ **/browse/featured**
++ **/browse/featured** (home page of music player)
 + /browse/podcasts
 + /browse/charts
 + **/browse/genres**
@@ -55,9 +64,14 @@ Our frontend routes are organized as follows: (bold takes priority)
 #### /album
 + **/album/:id**
 
+#### /artist
++ **/artist/:id**
+
 #### /plalist
 + **playlist/:id**
+(note: using the webplayer, I don't see a frontend route to create a playlist, it's most likely an ajax request)
 
 #### /user
 + **/settings/account**
-+ **/account/overview/**
++ /account/overview/
+(note: I don't know how to search for users. The only option I see is the friends tab through the app and that goes through facebook.)
