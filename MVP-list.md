@@ -1,37 +1,34 @@
 # MVP list
 
-### 0. Prep
-+ Font-awesome (for Spotify logo and button icons)
-+ Font Family: Circular (need something similar)
-+ Need color palette
-
 
 ### 1. Hosting on Heroku
 + Properly setup Heroku and AWS
 
 
-### 2. Home Page and Auth (1 day)
+### 2. Home Page and User Auth
 + Create Landing Page, SignIn and Login page
 + Redirect to player (React) on successful login
 
-### 3. Song/Playlist CRUD (X day)
+
+### 3. Song/Playlist CRUD
 + UI: Main layer, User/playlist Layer, Audio Layer, Friends Layer
 + Allow user to create a playlist and add music
 
 
-### 4. Browsing of Albums/Artists (2 days)
+### 4. Browsing of Albums/Artists
 + Allow user to view a list of songs
 
 
-### 5. Continuous play while navigating site (2 day)
-+ Properly implement the Queue and History
+### 5. Continuous play while navigating site
++ Properly implement the Queue
 
 
-### 6. Search (2 day)
+### 6. Search
 + Search tab that brings up a list of Songs/Albums/Artists/Users
 
+
 ### 7. Production README
-+ Create a Production README before final day
++ Create a Production README
 
 
 ### 8. Bonus: Following playlists/Friending users
