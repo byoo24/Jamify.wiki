@@ -31,13 +31,9 @@
 + Create a Production README
 
 
-### 8. Bonus: Following playlists/Friending users
-+ View playlists of playlists and friends' public playlists
-
-
-### 9. Bonus: Radio (shuffle play)
+### 8. Bonus: Radio (shuffle play)
 + Need to revisit this
 
 
-### 10. Bonus: Explore Page
+### 9. Bonus: Explore Page
 + Need to revisit this
