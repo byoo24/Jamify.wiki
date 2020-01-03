@@ -16,11 +16,11 @@
 + DELETE /api/session - log out
 
 **`playlists`**
-+ GET /api/playlists - returns array of playlists
-+ GET /api/playlists/:id - returns a single playlist
-+ POST /api/playlists - creates a new playlist
-+ PATCH /api/playlists - edit a playlist
-+ DELETE /api/playlists/:id - destroys a playlist
++ GET /api/users/:user_id/playlists - returns array of playlists
++ GET /api/users/:user_id/playlists/:id - returns a single playlist
++ POST /api/users/:user_id/playlists - creates a new playlist
++ PATCH /api/users/:user_id/playlists/:id - edit a playlist
++ DELETE /api/users/:user_id/playlists/:id - destroys a playlist
 + POST /api/playlists/:id/songs/:id - add a song to playlist
 + DELETE /api/playlists/:id/songs/:id - remove a song from playlist
 
@@ -34,7 +34,7 @@
 
 
 **`albums`**
-+ GET /api/artists/:id/album/ - return array of albums made by an artist
++ GET /api/albums/:id - returns an album
 
 
 **`genres`**
